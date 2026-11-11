@@ -1,12 +1,12 @@
-   # Python environment
-   .venv/
-   __pycache__/
+# Python environment
+.venv/
+__pycache__/
 
-   # PyCharm settings
-   .idea/
+# PyCharm settings
+.idea/
 
-   # Jupyter
-   .ipynb_checkpoints/
+# Jupyter
+.ipynb_checkpoints/
 
-   # Generated model files
-   data/*.pkl
+# Generated model files
+data/*.pkl
